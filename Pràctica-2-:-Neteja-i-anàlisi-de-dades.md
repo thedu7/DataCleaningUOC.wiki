@@ -1,1 +1,1 @@
-Welcome to the DataCleaningUOC wiki!
+Aquesta segona pràctica de l'assignatura, Tipologia y cicle de vida de dades del màster de Data Science de la UOC (Universitat Oberta de Catalunya), es pretén analitzar un dataset mitjançant l'aplicació de mètodes de estadístics. Per comprobar els coneixements adquirits al llarg de la pràctica, adjunto en aquest repositori un exemple d'extracció de dades de la web https://www.kaggle.com/jsphyg/weather-dataset-rattle-package.
